@@ -1,0 +1,161 @@
+{
+ "tag": "mgn",
+ "model": "MeshGraphNet",
+ "parameters": 184561,
+ "threads": 1,
+ "config": {
+  "model": {
+   "type": "mgn",
+   "processor_size": 8,
+   "hidden_dim": 48,
+   "num_layers_mlp": 2,
+   "aggregation": "sum",
+   "mlp_width": 64,
+   "mlp_layers": 4,
+   "use_wall_distance": true
+  },
+  "train": {
+   "tag": "mgn",
+   "out_dir": "checkpoints",
+   "batch_size": 2,
+   "epochs": 15,
+   "lr": 0.001,
+   "lr_min": 1e-05,
+   "rotate_augment": true,
+   "threads": 1,
+   "loss": "mse"
+  }
+ },
+ "train_seconds": 1640.9852747690002,
+ "log": [
+  {
+   "epoch": 1,
+   "seconds": 110.77441784000007,
+   "val_field_l2_mean": 0.26556335950020676,
+   "val_eta_rel_err_mean": 0.5464647891540222,
+   "lr": 0.0009891830623632357,
+   "saved": true,
+   "train_loss": 0.023281074867039328
+  },
+  {
+   "epoch": 2,
+   "seconds": 233.285913165,
+   "val_field_l2_mean": 0.1730156178803003,
+   "val_eta_rel_err_mean": 0.15972789468896367,
+   "lr": 0.0009572050015330846,
+   "saved": true,
+   "train_loss": 0.00425503719234257
+  },
+  {
+   "epoch": 3,
+   "seconds": 337.079865722,
+   "val_field_l2_mean": 0.12855894330801954,
+   "val_eta_rel_err_mean": 0.10254442028667671,
+   "lr": 0.000905463412215597,
+   "saved": true,
+   "train_loss": 0.003625030533688308
+  },
+  {
+   "epoch": 4,
+   "seconds": 450.50942046599994,
+   "val_field_l2_mean": 0.1797967660395535,
+   "val_eta_rel_err_mean": 0.2671965344378247,
+   "lr": 0.0008362196501476327,
+   "train_loss": 0.002592835239662842
+  },
+  {
+   "epoch": 5,
+   "seconds": 561.332341653,
+   "val_field_l2_mean": 0.09214795989527975,
+   "val_eta_rel_err_mean": 0.03913958364936416,
+   "lr": 0.0007524999999999974,
+   "saved": true,
+   "train_loss": 0.0026891747073932494
+  },
+  {
+   "epoch": 6,
+   "seconds": 665.023314214,
+   "val_field_l2_mean": 0.1858097323296134,
+   "val_eta_rel_err_mean": 0.18081106960768026,
+   "lr": 0.000657963412215597,
+   "train_loss": 0.002636995098388676
+  },
+  {
+   "epoch": 7,
+   "seconds": 798.3129611240001,
+   "val_field_l2_mean": 0.11338476554699552,
+   "val_eta_rel_err_mean": 0.08461856642939085,
+   "lr": 0.0005567415893174867,
+   "train_loss": 0.0025424058299298243
+  },
+  {
+   "epoch": 8,
+   "seconds": 906.563236687,
+   "val_field_l2_mean": 0.112996297450956,
+   "val_eta_rel_err_mean": 0.05204523802287724,
+   "lr": 0.00045325841068251046,
+   "train_loss": 0.002060491242256527
+  },
+  {
+   "epoch": 9,
+   "seconds": 1028.706660593,
+   "val_field_l2_mean": 0.08667649228777005,
+   "val_eta_rel_err_mean": 0.028214312402388784,
+   "lr": 0.0003520365877843994,
+   "saved": true,
+   "train_loss": 0.0020892651481517533
+  },
+  {
+   "epoch": 10,
+   "seconds": 1138.4897436390002,
+   "val_field_l2_mean": 0.09627573793165065,
+   "val_eta_rel_err_mean": 0.039834748971635615,
+   "lr": 0.0002574999999999993,
+   "train_loss": 0.0016989313933587862
+  },
+  {
+   "epoch": 11,
+   "seconds": 1247.224251989,
+   "val_field_l2_mean": 0.09179928565392248,
+   "val_eta_rel_err_mean": 0.0631301540618425,
+   "lr": 0.0001737803498523649,
+   "train_loss": 0.0015667130436137692
+  },
+  {
+   "epoch": 12,
+   "seconds": 1347.7103141510001,
+   "val_field_l2_mean": 0.07791500399155889,
+   "val_eta_rel_err_mean": 0.021791628422420453,
+   "lr": 0.00010453658778440104,
+   "saved": true,
+   "train_loss": 0.0015068810011863814
+  },
+  {
+   "epoch": 13,
+   "seconds": 1443.594690931,
+   "val_field_l2_mean": 0.07963348522355952,
+   "val_eta_rel_err_mean": 0.03812263015325838,
+   "lr": 5.279499846691271e-05,
+   "train_loss": 0.001465324036810974
+  },
+  {
+   "epoch": 14,
+   "seconds": 1541.8924090350001,
+   "val_field_l2_mean": 0.07742263357550491,
+   "val_eta_rel_err_mean": 0.030215930347738625,
+   "lr": 2.081693763676633e-05,
+   "saved": true,
+   "train_loss": 0.0014217382797975613
+  },
+  {
+   "epoch": 15,
+   "seconds": 1640.972377098,
+   "val_field_l2_mean": 0.0769132039417756,
+   "val_eta_rel_err_mean": 0.024206596574621476,
+   "lr": 1e-05,
+   "saved": true,
+   "train_loss": 0.001396906811453391
+  }
+ ],
+ "seed": 0
+}

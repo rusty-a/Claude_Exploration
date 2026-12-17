@@ -1,0 +1,162 @@
+{
+ "tag": "mgn_prior",
+ "model": "MeshGraphNet",
+ "parameters": 184609,
+ "threads": 1,
+ "config": {
+  "model": {
+   "type": "mgn",
+   "processor_size": 8,
+   "hidden_dim": 48,
+   "num_layers_mlp": 2,
+   "aggregation": "sum",
+   "mlp_width": 64,
+   "mlp_layers": 4,
+   "use_wall_distance": true,
+   "use_prior": true
+  },
+  "train": {
+   "tag": "mgn_prior",
+   "out_dir": "checkpoints",
+   "loss": "mse",
+   "batch_size": 2,
+   "epochs": 15,
+   "lr": 0.001,
+   "lr_min": 1e-05,
+   "rotate_augment": true,
+   "threads": 1
+  }
+ },
+ "train_seconds": 1694.0537197079998,
+ "log": [
+  {
+   "epoch": 1,
+   "seconds": 111.72601381899995,
+   "train_loss": 0.004969296493360768,
+   "val_field_l2_mean": 0.18703619135883237,
+   "val_eta_rel_err_mean": 0.267137274298589,
+   "lr": 0.0009891830623632357,
+   "saved": true
+  },
+  {
+   "epoch": 2,
+   "seconds": 225.64872245000015,
+   "train_loss": 0.0019132955239759516,
+   "val_field_l2_mean": 0.14331234855350158,
+   "val_eta_rel_err_mean": 0.21930806603453348,
+   "lr": 0.0009572050015330846,
+   "saved": true
+  },
+  {
+   "epoch": 3,
+   "seconds": 335.6492245950003,
+   "train_loss": 0.0016265434866151432,
+   "val_field_l2_mean": 0.17335772614854023,
+   "val_eta_rel_err_mean": 0.33606104911780893,
+   "lr": 0.000905463412215597
+  },
+  {
+   "epoch": 4,
+   "seconds": 460.55836507899994,
+   "train_loss": 0.0016998399413637344,
+   "val_field_l2_mean": 0.13074545125979048,
+   "val_eta_rel_err_mean": 0.2346226189507405,
+   "lr": 0.0008362196501476327,
+   "saved": true
+  },
+  {
+   "epoch": 5,
+   "seconds": 589.28503555,
+   "train_loss": 0.0015512669711218526,
+   "val_field_l2_mean": 0.10356698415676743,
+   "val_eta_rel_err_mean": 0.08955159506923453,
+   "lr": 0.0007524999999999974,
+   "saved": true
+  },
+  {
+   "epoch": 6,
+   "seconds": 707.1476667760003,
+   "train_loss": 0.001375426031029292,
+   "val_field_l2_mean": 0.08909121020810203,
+   "val_eta_rel_err_mean": 0.0900812501264543,
+   "lr": 0.000657963412215597,
+   "saved": true
+  },
+  {
+   "epoch": 7,
+   "seconds": 810.3839179900001,
+   "train_loss": 0.0012722958607696456,
+   "val_field_l2_mean": 0.09268553447053852,
+   "val_eta_rel_err_mean": 0.11414993898067101,
+   "lr": 0.0005567415893174867
+  },
+  {
+   "epoch": 8,
+   "seconds": 917.062571901,
+   "train_loss": 0.0012832271355970686,
+   "val_field_l2_mean": 0.07833418443671997,
+   "val_eta_rel_err_mean": 0.07749714027697213,
+   "lr": 0.00045325841068251046,
+   "saved": true
+  },
+  {
+   "epoch": 9,
+   "seconds": 1032.0232972910003,
+   "train_loss": 0.0012306505924641442,
+   "val_field_l2_mean": 0.0750038066866415,
+   "val_eta_rel_err_mean": 0.052702575528406875,
+   "lr": 0.0003520365877843994,
+   "saved": true
+  },
+  {
+   "epoch": 10,
+   "seconds": 1138.299654893,
+   "train_loss": 0.0012109053816876287,
+   "val_field_l2_mean": 0.07062910928769078,
+   "val_eta_rel_err_mean": 0.04520930774029648,
+   "lr": 0.0002574999999999993,
+   "saved": true
+  },
+  {
+   "epoch": 11,
+   "seconds": 1247.1597332000006,
+   "train_loss": 0.0012145338585014542,
+   "val_field_l2_mean": 0.08387334473595488,
+   "val_eta_rel_err_mean": 0.09687077136798895,
+   "lr": 0.0001737803498523649
+  },
+  {
+   "epoch": 12,
+   "seconds": 1364.9522358159998,
+   "train_loss": 0.0011478578469298858,
+   "val_field_l2_mean": 0.0707320896184469,
+   "val_eta_rel_err_mean": 0.04638996690836064,
+   "lr": 0.00010453658778440104
+  },
+  {
+   "epoch": 13,
+   "seconds": 1474.8999494670002,
+   "train_loss": 0.0011293825536635418,
+   "val_field_l2_mean": 0.07056213720643087,
+   "val_eta_rel_err_mean": 0.04356971331814223,
+   "lr": 5.279499846691271e-05,
+   "saved": true
+  },
+  {
+   "epoch": 14,
+   "seconds": 1579.714594486,
+   "train_loss": 0.0011175958062864312,
+   "val_field_l2_mean": 0.07140688295607575,
+   "val_eta_rel_err_mean": 0.04819512891142672,
+   "lr": 2.081693763676633e-05
+  },
+  {
+   "epoch": 15,
+   "seconds": 1694.0525546410004,
+   "train_loss": 0.0011058257834804408,
+   "val_field_l2_mean": 0.07069081035331495,
+   "val_eta_rel_err_mean": 0.04553977648827969,
+   "lr": 1e-05
+  }
+ ]
+}

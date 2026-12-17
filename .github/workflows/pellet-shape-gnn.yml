@@ -1,0 +1,17 @@
+name: pellet-shape-gnn
+on:
+  push:
+    paths: ["pellet-shape-gnn/**", ".github/workflows/pellet-shape-gnn.yml"]
+  pull_request:
+    paths: ["pellet-shape-gnn/**", ".github/workflows/pellet-shape-gnn.yml"]
+jobs:
+  solver-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults: {run: {working-directory: pellet-shape-gnn}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy scipy shapely meshpy omegaconf pytest
+      - run: pytest -q tests
