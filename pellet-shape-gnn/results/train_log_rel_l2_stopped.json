@@ -1,0 +1,57 @@
+{
+ "note": "train.loss=rel_l2 (per-graph relative L2). Stopped by hand after 3 epochs: unstable, far worse than MSE at the same epoch.",
+ "runs": {
+  "mgn": [
+   {
+    "epoch": 1,
+    "seconds": 95.59668700300017,
+    "train_loss": 4.258180621794114,
+    "val_field_l2_mean": 1.3418481732302778,
+    "val_eta_rel_err_mean": 1.4376542022679208,
+    "lr": 0.0009891830623632357
+   },
+   {
+    "epoch": 2,
+    "seconds": 191.48065998099992,
+    "train_loss": 1.9952559740593037,
+    "val_field_l2_mean": 0.9032541918057204,
+    "val_eta_rel_err_mean": 0.720263063670601,
+    "lr": 0.0009572050015330846
+   },
+   {
+    "epoch": 3,
+    "seconds": 295.0561535249999,
+    "train_loss": 0.7363187100738287,
+    "val_field_l2_mean": 0.5629923880881481,
+    "val_eta_rel_err_mean": 0.35310420405213866,
+    "lr": 0.000905463412215597
+   }
+  ],
+  "mgn_prior": [
+   {
+    "epoch": 1,
+    "seconds": 101.5825280629997,
+    "train_loss": 0.8242284595565859,
+    "val_field_l2_mean": 0.16931728434504112,
+    "val_eta_rel_err_mean": 0.20883985105869093,
+    "lr": 0.0009891830623632357
+   },
+   {
+    "epoch": 2,
+    "seconds": 206.2629293529999,
+    "train_loss": 0.3301314989929475,
+    "val_field_l2_mean": 0.48969069318529096,
+    "val_eta_rel_err_mean": 1.2281606452822453,
+    "lr": 0.0009572050015330846
+   },
+   {
+    "epoch": 3,
+    "seconds": 307.49082590299986,
+    "train_loss": 0.5942988909115532,
+    "val_field_l2_mean": 0.18436497288980908,
+    "val_eta_rel_err_mean": 0.2328544551920961,
+    "lr": 0.000905463412215597
+   }
+  ]
+ }
+}

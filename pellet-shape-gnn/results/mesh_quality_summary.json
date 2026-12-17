@@ -1,0 +1,16 @@
+{
+ "n_meshes": 780,
+ "n_rejected": 0,
+ "thresholds": {
+  "min_angle_deg": 20.0,
+  "max_aspect_ratio": 2.5
+ },
+ "worst_min_angle_deg": 28.000324641901077,
+ "worst_max_angle_deg": 123.99313768596721,
+ "worst_aspect_ratio": 2.4184340982964185,
+ "worst_area_rel_error_vs_exact_shape": 0.00047127150163058223,
+ "nodes_min": 1472,
+ "nodes_max": 2296,
+ "nodes_mean": 1853.8833333333334,
+ "all_boundary_nodes_ok": true
+}
